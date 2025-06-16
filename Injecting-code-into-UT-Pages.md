@@ -2,7 +2,7 @@
 
 This page documents how we inject code into supported pages across the UT Austin web ecosystem.
 
-# Choosing a page to inject on
+## Choosing a page to inject on
 Current URL is obtained through `window.location.href`
 
 ## siteSupport
